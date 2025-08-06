@@ -1,0 +1,15 @@
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.exe.config
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.exe
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.pdb
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.csproj.AssemblyReference.cache
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.csproj.CoreCompileInputs.cache
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.exe
+C:\Users\kauan\source\repos\Sistema_de_tarefas_T2m_2\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.pdb
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.exe.config
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.exe
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\bin\Debug\projetoSistemaDeTarefas.pdb
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.csproj.AssemblyReference.cache
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.exe.config
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.csproj.CoreCompileInputs.cache
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.exe
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\projetoSistemaDeTarefas\obj\Debug\projetoSistemaDeTarefas.pdb

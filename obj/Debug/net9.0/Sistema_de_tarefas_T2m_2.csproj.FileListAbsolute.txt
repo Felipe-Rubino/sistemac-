@@ -1,0 +1,6 @@
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.csproj.AssemblyReference.cache
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.AssemblyInfoInputs.cache
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.AssemblyInfo.cs
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.csproj.CoreCompileInputs.cache
+D:\Tarefat2m\Sistema-de-Agendamento-de-tarefas_API\obj\Debug\net9.0\Sistema_de_tarefas_T2m_2.sourcelink.json

@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\service\\tarefaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\service\\tarefaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C92CA09-F6C1-4F8C-9CCF-639181BCE4FE}|sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m.testes\\usertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C92CA09-F6C1-4F8C-9CCF-639181BCE4FE}|sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj|solutionrelative:sistemadetarefast2m.testes\\usertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C92CA09-F6C1-4F8C-9CCF-639181BCE4FE}|sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m.testes\\sistemadetarefast2m.testes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1C92CA09-F6C1-4F8C-9CCF-639181BCE4FE}|sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj|solutionrelative:sistemadetarefast2m.testes\\sistemadetarefast2m.testes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\controllers\\tarefascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\controllers\\tarefascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\dto\\createtarefadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\dto\\createtarefadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\repository\\tarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\repository\\tarefarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|d:\\tarefat2m\\sistema-de-agendamento-de-tarefas_api\\sistemadetarefast2m\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F54BFC8-4A79-4BDE-8C09-7211A59B45CC}|sistemaDeTarefasT2m\\sistemaDeTarefasT2m.csproj|solutionrelative:sistemadetarefast2m\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\TokenService.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Service\\TokenService.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\TokenService.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Service\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T01:51:11.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Service\\UserService.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\UserService.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Service\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T01:51:11.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserTest.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m.testes\\UserTest.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m.testes\\UserTest.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m.testes\\UserTest.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m.testes\\UserTest.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T01:48:59.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "sistemaDeTarefasT2m.testes",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj",
+              "RelativeToolTip": "sistemaDeTarefasT2m.testes\\sistemaDeTarefasT2m.testes.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-06T01:46:49.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TarefaService.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\TarefaService.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Service\\TarefaService.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Service\\TarefaService.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Service\\TarefaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:57:11.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TarefasController.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Controllers\\TarefasController.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Controllers\\TarefasController.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Controllers\\TarefasController.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Controllers\\TarefasController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAtwCQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:54:11.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:53:34.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TarefaRepository.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Repository\\TarefaRepository.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Repository\\TarefaRepository.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Repository\\TarefaRepository.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Repository\\TarefaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:56:17.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateTarefaDto.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\DTO\\CreateTarefaDto.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\DTO\\CreateTarefaDto.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\DTO\\CreateTarefaDto.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\DTO\\CreateTarefaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:42:10.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Program.cs",
+              "RelativeDocumentMoniker": "sistemaDeTarefasT2m\\Program.cs",
+              "ToolTip": "D:\\Tarefat2m\\Sistema-de-Agendamento-de-tarefas_API\\sistemaDeTarefasT2m\\Program.cs",
+              "RelativeToolTip": "sistemaDeTarefasT2m\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T00:42:55.214Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
